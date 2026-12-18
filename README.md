@@ -51,6 +51,7 @@ cellranger|5.0|docker pull pgc-images.sbgenomics.com/d3b-bixu/cellranger:5.0
 cellranger|6.0|docker pull pgc-images.sbgenomics.com/d3b-bixu/cellranger:6.0
 cellranger|6.1.2|docker pull pgc-images.sbgenomics.com/d3b-bixu/cellranger:6.1.2
 cellranger|9.0.1|docker pull pgc-images.sbgenomics.com/d3b-bixu/cellranger:9.0.1
+cnvkit|v0.9.3-hotfix-1|docker pull pgc-images.sbgenomics.com/d3b-bixu/cnvkit:v0.9.3-hotfix-1
 cnvnator|v0.4.1|docker pull pgc-images.sbgenomics.com/d3b-bixu/cnvnator:v0.4.1
 codex2|3.8|docker pull pgc-images.sbgenomics.com/d3b-bixu/codex2:3.8
 consensus-merge|1.0.0|docker pull pgc-images.sbgenomics.com/d3b-bixu/consensus-merge:1.0.0
